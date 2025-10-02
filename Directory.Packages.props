@@ -4,8 +4,8 @@
     <EnablePackageVersionOverride>false</EnablePackageVersionOverride>
   </PropertyGroup>
   <ItemGroup>
-    <PackageVersion Include="Itmo.Dev.Editorconfig" Version="1.0.7" />
-    <PackageVersion Include="Itmo.Dev.Platform.Persistence.Postgres" Version="1.0.112" />
+    <PackageVersion Include="Itmo.Dev.Editorconfig" Version="1.0.12" />
+    <PackageVersion Include="Itmo.Dev.Platform.Persistence.Postgres" Version="1.2.288" />
     <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="8.0.0" />
     <PackageVersion Include="SourceKit.Generators.Builder" Version="1.2.34" />
     <PackageVersion Include="Swashbuckle.AspNetCore" Version="6.8.1" />

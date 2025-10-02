@@ -3,6 +3,7 @@ using Lab2.Tools.Abstractions.Persistence;
 using Lab2.Tools.Models;
 using Lab2.Tools.Tools;
 using Microsoft.AspNetCore.Mvc;
+using System.ComponentModel.DataAnnotations;
 
 namespace Lab2.Tools.Controllers;
 
@@ -21,7 +22,7 @@ public class ConfigurationController : ControllerBase
 
     [HttpGet]
     public async Task<ActionResult<QueryConfigurationsResponse>> QueryAsync(
-        [FromQuery] int pageSize,
+        [FromQuery] [Range(1, 200)] int pageSize,
         [FromQuery] string? pageToken = null)
     {
         CancellationToken cancellationToken = HttpContext.RequestAborted;
